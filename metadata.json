@@ -1,0 +1,6 @@
+{
+  "name": "BIYAHE MANILA",
+  "description": "Metro Manila Active Transit Tracker & Predictive Commuter Command for LRT-1, LRT-2, MRT-3, EDSA Carousel BRT, and MMDA Pasig River Ferry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
